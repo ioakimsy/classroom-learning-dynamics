@@ -2,7 +2,7 @@
 
 This repository contains the simulation and analysis code for
 
-> C. I. T. Sy, R. M. L. Roxas-Villanueva, J. Y. Bantang, "Learning dynamics as a heterogeneous cellular automaton: comparing broadcast and nearest-neighbor interaction regimes in a classroom model", *Physica A* (under review).
+> C. I. T. Sy, R. M. L. Roxas-Villanueva, J. Y. Bantang, "Learning dynamics as a heterogeneous cellular automaton: comparing broadcast and nearest-neighbor interaction regimes in a classroom model", *Physica A* (2026), https://doi.org/10.1016/j.physa.2026.132342.
 
 It also contains the parameter table, including the random seed of every run, and the summary data behind every figure and table. The full simulation output is regenerated exactly from these seeds in a few minutes.
 
